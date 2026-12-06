@@ -16,6 +16,8 @@ src/data.js
 # Your song. Do not publish music you do not own.
 audio/
 *.mp3
+# The one included track (see music/README.md).
+!music/sugar-paradox-2-instrumental.mp3
 *.wav
 *.m4a
 *.flac

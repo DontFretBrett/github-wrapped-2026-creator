@@ -1,13 +1,14 @@
-// Your song, described to the film. Edit this file to retime the film to a different track.
+// The song, described to the film. Edit this file to cut the film to a different track.
 // The skill in skills/wrapped-sync-music explains how to measure these.
 //
-// Every anchor is a time in seconds into YOUR track. The film stretches each chapter to fit.
-// The defaults below are the track the film was authored against (77.3 BPM, 4/4), so they change nothing.
-// With no song at all, leave this file alone: the film still works, it just is not cut to anything.
+// Every anchor is a time in seconds into the track. The film stretches each chapter to fit.
+// The defaults below are the included track, "Sugar Paradox 2 (Instrumental)" by DontFretBrett (77.3 BPM, 4/4),
+// which the film was authored against, so out of the box the cuts land on its beats. See music/README.md
+// for the terms it is offered under. You are welcome to use any song you have the right to use instead.
 
 export const music = {
-  /** Path to the audio file, relative to the repo root. `null` exports a silent film. Keep your song out of public repos unless you own it. */
-  file: null,
+  /** Path to the audio file, relative to the repo root. `null` exports a silent film. Put your own song in audio/ (ignored by git). */
+  file: 'music/sugar-paradox-2-instrumental.mp3',
 
   /** Tempo and the time of any one beat: drives the pulse of the first and last cube. */
   bpm: 77.327,

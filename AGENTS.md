@@ -21,7 +21,7 @@ This repository makes a cinematic "GitHub Wrapped" film of one person's year of 
 4. **Look at the picture.** After every visual change: build, render frames, open the image. Do not judge by reading code.
 5. **Do not publish for them.** No pushing, uploading or posting the film unless the person asks.
 6. **Say what you could not check.** You cannot hear the music or watch real-time playback. Say so in the hand-over.
-7. **No music you were not given.** Do not download a song. The person supplies one they may use, or the film is silent.
+7. **No music you were not given.** Do not download a song. Use the included track (`music/`, terms in `music/README.md`), a song the person supplies and may use, or export silent.
 
 ## Commands
 
@@ -58,7 +58,7 @@ npm run skills                   # validate the skills against the Agent Skills 
 | `src/data.js` | Generated numbers the film reads | ignored |
 | `src/story.js` | Every word on screen | yes: edit freely in their copy |
 | `src/music.js` | Where the film's moments fall in their song | yes: edit freely in their copy |
-| `audio/` | Their song | ignored |
+| `audio/` | Their own song, if they do not use the included track in `music/` | ignored |
 | `TREATMENT.md`, `NOTES.md` | The plan and the record (from `templates/`) | ignored |
 
 ## Working on this repository itself

@@ -14,7 +14,7 @@ Thank you for wanting to improve this. A few things make a contribution easy to 
 
 Do not put real GitHub data in an issue, a pull request, a screenshot or a commit: no `data/`, no `wrapped.config.json`, no `src/data.js`, no private repository names, no frames rendered from a real account. If you need to show a problem that only your data triggers, describe its shape ("one project is 95% of the year", "no pull requests") and, if you can, change `tools/wrapped/sample_data.py` to reproduce it.
 
-Do not add music files.
+Do not add music files. The one included track is there with its author's permission; nothing else can be assumed to be.
 
 ## What is welcome
 

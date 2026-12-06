@@ -76,7 +76,7 @@ python3 tools/wrapped/privacy_check.py
 
 Confirm, from the output and the two images:
 
-- duration equals `anchors.end`; frame count is duration × 60; there is an audio stream if there is a song
+- duration equals `anchors.end`; frame count is duration × 60; there is an audio stream unless `file` is `null` in `src/music.js`
 - the contact sheet shows every chapter, in order, with its text
 - the last frames go to black, **text included**
 - the last half second of audio is far quieter than the body of the song

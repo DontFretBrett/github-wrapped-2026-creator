@@ -10,7 +10,7 @@ One cube per contribution, on screen from the first frame to the last. The cubes
 
 ## What you get
 
-- A 1920×1080, 60 fps video file of your year, cut to a song you supply (or silent)
+- A 1920×1080, 60 fps video file of your year, cut to the included track or to any song you supply
 - Every number on screen computed from your real commits, pull requests and issues
 - Private work counted but never named: you choose exactly which projects appear by name
 - A film that is identical on every export, so you can fix one word and render again
@@ -83,13 +83,15 @@ The words are in [`src/story.js`](src/story.js). The timing to your song is in [
 
 ## How it works
 
-The film is one WebGL scene in a single self-contained HTML file. Every frame is a pure function of time, which is what lets a headless browser render it frame by frame into a video that is the same on every run. `tools/wrapped/film.mjs` asks for each frame, averages sub-frames for motion blur, and pipes the result to ffmpeg with your song underneath.
+The film is one WebGL scene in a single self-contained HTML file, built on the engine from the [cinematic deck playbook](https://github.com/DontFretBrett/cinematic-deck-playbook), which also documents the techniques behind it. Every frame is a pure function of time, which is what lets a headless browser render it frame by frame into a video that is the same on every run. `tools/wrapped/film.mjs` asks for each frame, averages sub-frames for motion blur, and pipes the result to ffmpeg with your song underneath.
 
 The layouts size themselves to your data, so a year of 500 contributions and a year of 50,000 are framed the same way. [`skills/wrapped-change-the-film/references/architecture.md`](skills/wrapped-change-the-film/references/architecture.md) is the one-page map.
 
 ## Music
 
-No music is included. Supply a song you have the right to use, or export silent and add music in an editor. Audio files are ignored by git here.
+One track is included: **"Sugar Paradox 2 (Instrumental)" by DontFretBrett**, in [`music/`](music/). The film was authored against it, so out of the box every cut lands on its beats. You may use it in your own Wrapped film; [`music/README.md`](music/README.md) has the terms.
+
+You are welcome to use any other song you have the right to use: put it in `audio/` (ignored by git) and the agent will measure it and re-cut the film to it. Or set `file: null` in `src/music.js` to export silent and add music in an editor.
 
 ## What has and has not been tested
 
@@ -103,6 +105,6 @@ Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Ne
 
 ## Credits and licence
 
-MIT, see [LICENSE](LICENSE). The rendering engine comes from the [cinematic deck playbook](https://github.com/DontFretBrett/cinematic-deck-playbook). Built with [three.js](https://threejs.org), [esbuild](https://esbuild.github.io) and [Playwright](https://playwright.dev). The typeface is Geist, under the SIL Open Font License (`assets/fonts/GEIST-LICENSE.txt`).
+The code is MIT, see [LICENSE](LICENSE); the included song has its own terms in [`music/README.md`](music/README.md). The rendering engine comes from the [cinematic deck playbook](https://github.com/DontFretBrett/cinematic-deck-playbook). Built with [three.js](https://threejs.org), [esbuild](https://esbuild.github.io) and [Playwright](https://playwright.dev). The typeface is Geist, under the SIL Open Font License (`assets/fonts/GEIST-LICENSE.txt`).
 
 Not affiliated with GitHub.

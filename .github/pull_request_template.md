@@ -11,4 +11,4 @@
 ## Privacy
 
 - [ ] No real GitHub data in this pull request: no `data/`, no `wrapped.config.json`, no `src/data.js`, no screenshots of a real account, no private repository names
-- [ ] No music files
+- [ ] No added music files

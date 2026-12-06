@@ -10,7 +10,7 @@ metadata:
 
 # Cut the film to their song
 
-The film was authored against one track. You do not re-time the film by hand: you describe the new song in `src/music.js` and the film stretches each chapter to fit. With no song, skip this skill; the film exports silent at 2:00.
+The film was authored against one track, which is included (`music/sugar-paradox-2-instrumental.mp3`) and is the default in `src/music.js`. If the person is happy with it, skip this skill: the cuts already land. For any other song you do not re-time the film by hand: you describe the new song in `src/music.js` and the film stretches each chapter to fit. For no song at all, set `file: null`; the film exports silent at 2:00.
 
 **You cannot hear.** Everything here rests on measurements. Say so when you hand over, and ask the person to listen for whether the cuts land.
 
@@ -80,4 +80,4 @@ node tools/wrapped/film.mjs --size 960x540 --fps 30 --sub 1 --out dist/preview.m
 
 ## Rights
 
-The person must have the right to use the song where they will post the film. If they are unsure, export silent and let them add licensed music in their editor or on the platform. Never commit the song to a public repository.
+The included track may be used in a Wrapped film made with this project; `music/README.md` has the terms, including the credit to give. For any other song, the person must have the right to use it where they will post the film. If they are unsure, use the included track, or export silent and let them add licensed music in their editor or on the platform. Never commit their song to a public repository.

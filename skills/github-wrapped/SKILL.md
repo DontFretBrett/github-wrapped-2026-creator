@@ -29,7 +29,7 @@ Ask these together, once, then work without stopping for small things.
 1. **Whose year, and which year?** (`gh auth status` shows the account. The film covers Jan 1 to today, or the whole year if it is over.)
 2. **What may be named?** Offer: only public repositories; public plus the projects they choose; or nothing named at all. Personal, family, health, legal and client work is never named, whatever they pick.
 3. **What is the year about, in their words?** One sentence. You will test it against the data, but start from what they think happened.
-4. **A song?** They supply the file and must have the right to use it. No song is fine: the film exports silent and they can add music in an editor.
+4. **Which song?** The included track (`music/sugar-paradox-2-instrumental.mp3`: the film is already cut to it, and they may use it in their own Wrapped film, see `music/README.md`), a song of their own that they have the right to use, or none (the film exports silent and they add music in an editor).
 5. **Where will it be posted?** This decides how careful to be about employer and client work.
 
 ## The process
@@ -41,7 +41,7 @@ Do these in order. Each step has its own skill; read it when you get there.
 | 1 | Check the tools work: `npm install`, `npx playwright install chromium`, `npm run check` on the sample | this one |
 | 2 | Collect the year, list what they worked on, agree what is named, build the data file | `wrapped-collect-data` |
 | 3 | Find the story and rewrite the words | `wrapped-story` |
-| 4 | Cut the film to their song (skip if no song) | `wrapped-sync-music` |
+| 4 | Cut the film to their own song (skip for the included track, or no song) | `wrapped-sync-music` |
 | 5 | Change the picture, only if the story needs it | `wrapped-change-the-film` |
 | 6 | Check, export, verify the file, write the notes | `wrapped-render-verify` |
 
