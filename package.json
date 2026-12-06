@@ -1,0 +1,31 @@
+{
+  "name": "github-wrapped-creator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Make a cinematic GitHub Wrapped film of your own year of code, with an AI coding agent doing the work.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "sample": "python3 tools/wrapped/sample_data.py",
+    "collect": "python3 tools/wrapped/collect.py",
+    "inventory": "python3 tools/wrapped/inventory.py",
+    "data": "python3 tools/wrapped/build_data.py",
+    "privacy": "python3 tools/wrapped/privacy_check.py",
+    "frames": "node tools/wrapped/frames.mjs",
+    "shoot": "node tools/shoot.mjs",
+    "motion": "node tools/motion.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "film": "node tools/wrapped/film.mjs",
+    "skills": "node tools/validate_skills.mjs",
+    "check": "node build.mjs && node tools/shoot.mjs && node tools/motion.mjs && node tools/smoke.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "playwright": "^1.65.1"
+  }
+}

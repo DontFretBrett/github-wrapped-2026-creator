@@ -1,0 +1,25 @@
+node_modules/
+dist/
+shots/
+.DS_Store
+.venv/
+__pycache__/
+
+# ── Your own year: private by default ──────────────────────────────────────────
+# Raw GitHub data (private repository names, commit messages). Never commit this.
+data/
+# Your config lists private repository names.
+wrapped.config.json
+# Your generated data file. It holds only totals and the names you allow-listed, but it is yours:
+# remove this line in your own PRIVATE repository if you want to keep it under version control.
+src/data.js
+# Your song. Do not publish music you do not own.
+audio/
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.f32
+# Working notes about your own film.
+/NOTES.md
+/TREATMENT.md

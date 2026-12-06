@@ -1,0 +1,35 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the film with the sample data
+        run: npm run build
+      - name: Validate the skills
+        run: npm run skills
+      - name: The sample data is reproducible
+        run: |
+          python3 tools/wrapped/sample_data.py
+          git diff --exit-code examples/sample/data.js
+      - name: Python tools compile
+        run: python3 -m py_compile tools/wrapped/*.py
+      - name: No personal data is committed
+        run: |
+          for f in src/data.js wrapped.config.json data NOTES.md TREATMENT.md; do
+            if [ -e "$f" ]; then echo "::error::$f must not be committed to this repository"; exit 1; fi
+          done

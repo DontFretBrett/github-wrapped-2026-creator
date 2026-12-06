@@ -1,0 +1,22 @@
+{
+  "year": 2026,
+  "name": "Your Name",
+  "login": "your-github-login",
+  "timezone": "America/Los_Angeles",
+
+  "owners": ["your-github-login"],
+  "agentCoauthors": [],
+
+  "named": {
+    "Display Name One": ["your-github-login/repo-one", "your-github-login/repo-one-docs"],
+    "Display Name Two": ["your-github-login/repo-two"]
+  },
+  "taglines": {
+    "Display Name One": "One short line saying what it is"
+  },
+  "themes": {
+    "A theme in your own words": ["Display Name One", "your-github-login/some-private-repo"],
+    "Another theme": ["Display Name Two"]
+  },
+  "fallbackTheme": "Everything else"
+}
